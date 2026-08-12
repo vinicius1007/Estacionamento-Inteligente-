@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Parking</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <header class="cabecalho">
+            <h1>Status do Estacionamento</h1>
+            <p>Confira abaixo a disponibilidade das vagas.</p>
+        </header>
+
+        <section class="resumo">
+
+            <div class="resumo-card">
+                <div class="icone total">P</div>
+
+                <div>
+                    <span id="total-vagas">0</span>
+                    <p>Total de vagas</p>
+                </div>
+            </div>
+
+            <div class="resumo-card">
+                <div class="icone livre-icone">🚗</div>
+
+                <div>
+                    <span id="vagas-livres">0</span>
+                    <p>Vagas livres</p>
+                </div>
+            </div>
+
+            <div class="resumo-card">
+                <div class="icone ocupada-icone">🚗</div>
+
+                <div>
+                    <span id="vagas-ocupadas">0</span>
+                    <p>Vagas ocupadas</p>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="ocupacao">
+
+            <div class="ocupacao-topo">
+                <h2>Taxa de ocupação</h2>
+                <strong id="taxa-ocupacao">0%</strong>
+            </div>
+
+            <div class="barra">
+                <div
+                    class="barra-preenchimento"
+                    id="barra-ocupacao">
+                </div>
+            </div>
+
+            <div class="status-estacionamento">
+                <span
+                    class="status-bolinha"
+                    id="status-bolinha">
+                </span>
+
+                <strong id="status-texto">
+                    Baixa ocupação
+                </strong>
+
+                <span class="separador"></span>
+
+                <p id="status-descricao">
+                    O estacionamento está com baixa utilização.
+                </p>
+            </div>
+
+        </section>
+
+        <section
+            class="estacionamento"
+            id="estacionamento">
+        </section>
+
+        <section class="legenda">
+            <div>
+                <span class="bolinha verde"></span>
+                Vaga livre
+            </div>
+
+            <div>
+                <span class="bolinha vermelha"></span>
+                Vaga ocupada
+            </div>
+        </section>
+
+        <section class="horario">
+            <span>◷</span>
+            <p id="relogio">Horário: --:--:--</p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
